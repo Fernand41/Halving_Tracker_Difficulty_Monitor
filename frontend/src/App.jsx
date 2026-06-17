@@ -7,7 +7,6 @@ export default function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <div className="app-logo">₿</div>
         <div>
           <h1>BitDevs Cotonou</h1>
           <p>Halving Tracker & Difficulty Monitor</p>
